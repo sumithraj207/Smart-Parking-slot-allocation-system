@@ -21,7 +21,6 @@ A desktop/mobile parking slot allocation app built with **Python + Kivy**, using
 smart-parking/
 ├── SPS.py              # Full application — data classes, graph logic, and GUI
 ├── requirements.txt    # Python dependencies
-├── buildozer.spec      # Android packaging config (optional)
 └── .gitignore
 ```
 
